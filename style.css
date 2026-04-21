@@ -1,0 +1,86 @@
+body {
+    background-color: #0a0508; /* Very dark pink/black */
+    color: #ffffff;
+    font-family: 'Georgia', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+.subtitle {
+    letter-spacing: 8px;
+    font-size: 0.8rem;
+    color: #ffb3d1;
+    margin-bottom: 20px;
+}
+
+.main-title {
+    font-size: 4rem;
+    margin: 0;
+    letter-spacing: 5px;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.highlight {
+    color: #ff66aa;
+    font-style: italic;
+    text-shadow: 0 0 15px #ff3388;
+}
+
+.monthsary-text {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 2.5rem;
+    color: #ffb3d1;
+    margin-top: -10px;
+}
+
+.partner-name {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+}
+
+.action-area {
+    margin-top: 50px;
+}
+
+/* THE BUTTON STYLING */
+.glow-button {
+    display: inline-block;
+    padding: 15px 30px;
+    color: #ff66aa;
+    text-decoration: none;
+    border: 1px solid #ff66aa;
+    border-radius: 5px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    box-shadow: 0 0 10px rgba(255, 51, 136, 0.3);
+}
+
+.glow-button:hover {
+    background: #ff66aa;
+    color: #fff;
+    box-shadow: 0 0 25px #ff3388;
+}
+
+.file-subtext {
+    font-size: 0.7rem;
+    color: #666;
+    margin-top: 10px;
+    font-family: monospace;
+}
+
+.footer-text {
+    margin-top: 60px;
+    font-size: 0.7rem;
+    letter-spacing: 5px;
+    color: #444;
+}
